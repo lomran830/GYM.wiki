@@ -2,9 +2,9 @@
 ### Without Framework...
 * HTML
 * CSS/CSS3
-*sass
+* sass
 * Jequery
-*javascript
+* javascript
 ***
 
 > Visit it...
