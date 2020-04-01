@@ -2,8 +2,10 @@
 ### Without Framework...
 * HTML
 * CSS/CSS3
+*sass
 * Jequery
+*javascript
 ***
 
 > Visit it...
-[Go](https://priceless-edison-b6c93f.netlify.com/)
+[Go](https://pedantic-ramanujan-69a0d2.netlify.com/#about)
